@@ -1,4 +1,4 @@
-class Student {
+class ArgumentStudent {
     String name;
     int age;
     int marks;
@@ -11,12 +11,12 @@ class Student {
     }
 
     public static void main(String[] args) {
-        Student s1 = new Student();
+        ArgumentStudent s1 = new ArgumentStudent();
         s1.name = "Vani";
         s1.age = 20;
         s1.marks = 85;
 
-        Student s2 = new Student();
+        Student s2 = new ArgumentStudent();
         s2.name = "Anu";
         s2.age = 20;
         s2.marks = 90;
